@@ -53,7 +53,7 @@ ganhou = False
 perdeu = False
 
 print("==========================================================")
-print("JOGO DA FORCA: CAVALEIROS DO ZODÍACO!  🛡️")
+print("JOGO DA FORCA: CAVALEIROS DO ZODÍACO!  ")
 print("==========================================================")
 print("Adivinha o cavaleiro antes que o gato suma.")
 
@@ -76,7 +76,7 @@ while not ganhou and not perdeu:
         print("Você já tentou essa letra antes! Tente outra (não perde vida).")
         
         
-    # Guarda a letra tentada
+    # Guarda a letra 
     letras_usadas.append(chute)
     
     # Verifica se a letra existe na palavra secreta
